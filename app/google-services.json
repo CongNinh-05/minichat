@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "682938708537",
+    "project_id": "minichat-56a49",
+    "storage_bucket": "minichat-56a49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682938708537:android:536a4759991507990053e8",
+        "android_client_info": {
+          "package_name": "com.example.minichat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB24t8XjF01l0q_0KEzXIKYQ-DdqciPWuQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
